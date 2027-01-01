@@ -1,3 +1,6 @@
+// MOVED: jscroot/lib is now CrootJS (https://croot.js.org) and is no longer maintained.
+// New version: https://cdn.jsdelivr.net/gh/crootjs/lib@<version>/min/cookie.js
+// Import changes: https://croot.js.org/docs/en/migrasi
 // Fungsi untuk menyimpan cookie dengan hari kadaluwarsa
 export function setCookieWithExpireDay(cname, cvalue, exdays) {
   const d = new Date();

@@ -1,3 +1,6 @@
+// MOVED: jscroot/lib is now CrootJS (https://croot.js.org) and is no longer maintained.
+// New version: https://cdn.jsdelivr.net/gh/crootjs/lib@<version>/min/websocket.js
+// Import changes: https://croot.js.org/docs/en/migrasi
 export function openWebSocketSetId(id,url_ws){
     if (window["WebSocket"]) { //check browser support
       connectws(id,url_ws).then(function(server) {

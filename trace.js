@@ -1,3 +1,6 @@
+// MOVED: jscroot/lib is now CrootJS (https://croot.js.org) and is no longer maintained.
+// New version: https://cdn.jsdelivr.net/gh/crootjs/lib@<version>/min/trace.js
+// Import changes: https://croot.js.org/docs/en/migrasi
 // document.addEventListener('click', tapClick);
 // document.addEventListener('touchstart', tapClick);
 // document.addEventListener('touchmove', tapClick);

@@ -5,7 +5,7 @@ redirect_to: https://croot.js.org/lib/
 
 # JSCroot lib sekarang CrootJS
 
-Library ini sudah berganti nama menjadi **CrootJS**: [`crootjs/lib`](https://github.com/crootjs/lib), dokumentasi di [croot.js.org/docs](https://croot.js.org/docs/). Repo ini tidak diperbarui lagi. Versi lama (`v0.2.8` dan sebelumnya) tetap tersedia di jsDelivr, jadi aplikasi yang sudah memakainya tidak rusak.
+Library ini sudah berganti nama menjadi **CrootJS**: [`crootjs/lib`](https://github.com/crootjs/lib), dokumentasi di [croot.js.org/docs](https://croot.js.org/docs/). Repo ini tidak diperbarui lagi. Versi lama (`v0.2.9` dan sebelumnya) tetap tersedia di jsDelivr, jadi aplikasi yang sudah memakainya tidak rusak.
 
 Untuk pindah, ganti alamat import, lalu cek perbedaan fungsi di dokumentasi CrootJS (misalnya `api.js` kini juga mengembalikan Promise dan memberi `status: 0` saat jaringan gagal):
 

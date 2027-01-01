@@ -1,3 +1,6 @@
+// MOVED: jscroot/lib is now CrootJS (https://croot.js.org) and is no longer maintained.
+// New version: https://cdn.jsdelivr.net/gh/crootjs/lib@<version>/min/stp.js
+// Import changes: https://croot.js.org/docs/en/migrasi
 function validatePhoneNumber(phoneNumber) {
   if (!phoneNumber) {
     throw new Error("Phone number is required");
